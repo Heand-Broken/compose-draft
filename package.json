@@ -1,0 +1,25 @@
+{
+  "name": "compose-draft",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compose Draft - turn web pages into structured local reports with templates",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:firefox": "node build.mjs --target=firefox",
+    "build:all": "node build.mjs && node build.mjs --target=firefox",
+    "dev": "node build.mjs --watch",
+    "pack": "node scripts/pack.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "turndown": "^7.2.5"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.7",
+    "@types/turndown": "^5.0.6",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

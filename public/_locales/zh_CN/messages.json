@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "拾稿 Compose — 多网页填成一份结构化报告"
+  },
+  "extDesc": {
+    "message": "把多个网页的正文采集成素材卡片，按中文模板填入调研报告、读书笔记、会议纪要或竞品简报，本地导出带来源编号的文档。无账号、不上传。"
+  },
+  "actionTitle": {
+    "message": "打开拾稿 Compose"
+  },
+  "cmdOpen": {
+    "message": "打开拾稿 Compose 侧边栏"
+  }
+}

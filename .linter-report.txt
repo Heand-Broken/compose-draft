@@ -1,0 +1,106 @@
+Validation Summary:
+
+errors          0              
+notices         0              
+warnings        9              
+
+WARNINGS:
+
+Code                                  Message       Description              F
+KEY_FIREFOX_ANDROID_UNSUPPORTED_BY…   Manifest      "strict_min_version"     m
+_MIN_VERSION                          key not       requires Firefox for     s
+                                      supported     Android 140, which was    
+                                      by the        released before           
+                                      specified     version 142 introduced    
+                                      minimum       support for               
+                                      Firefox for   "browser_specific_set…    
+                                      Android       tings.gecko.data_coll…    
+                                      version       ection_permissions".      
+UNSAFE_VAR_ASSIGNMENT                 Unsafe        Due to both security     s
+                                      assignment    and performance          j
+                                      to            concerns, this may not    
+                                      innerHTML     be set using dynamic      
+                                                    values which have not     
+                                                    been adequately           
+                                                    sanitized. This can       
+                                                    lead to security          
+                                                    issues or fairly          
+                                                    serious performance       
+                                                    degradation.              
+UNSAFE_VAR_ASSIGNMENT                 Unsafe        Due to both security     s
+                                      assignment    and performance          j
+                                      to            concerns, this may not    
+                                      innerHTML     be set using dynamic      
+                                                    values which have not     
+                                                    been adequately           
+                                                    sanitized. This can       
+                                                    lead to security          
+                                                    issues or fairly          
+                                                    serious performance       
+                                                    degradation.              
+UNSAFE_VAR_ASSIGNMENT                 Unsafe        Due to both security     s
+                                      assignment    and performance          j
+                                      to            concerns, this may not    
+                                      innerHTML     be set using dynamic      
+                                                    values which have not     
+                                                    been adequately           
+                                                    sanitized. This can       
+                                                    lead to security          
+                                                    issues or fairly          
+                                                    serious performance       
+                                                    degradation.              
+UNSAFE_VAR_ASSIGNMENT                 Unsafe        Due to both security     s
+                                      assignment    and performance          j
+                                      to            concerns, this may not    
+                                      innerHTML     be set using dynamic      
+                                                    values which have not     
+                                                    been adequately           
+                                                    sanitized. This can       
+                                                    lead to security          
+                                                    issues or fairly          
+                                                    serious performance       
+                                                    degradation.              
+UNSAFE_VAR_ASSIGNMENT                 Unsafe        Due to both security     s
+                                      assignment    and performance          j
+                                      to            concerns, this may not    
+                                      innerHTML     be set using dynamic      
+                                                    values which have not     
+                                                    been adequately           
+                                                    sanitized. This can       
+                                                    lead to security          
+                                                    issues or fairly          
+                                                    serious performance       
+                                                    degradation.              
+UNSAFE_VAR_ASSIGNMENT                 Unsafe call   Due to both security     s
+                                      to            and performance          j
+                                      r.insertAd…   concerns, this may not    
+                                      jacentHTML    be set using dynamic      
+                                      for           values which have not     
+                                      argument 1    been adequately           
+                                                    sanitized. This can       
+                                                    lead to security          
+                                                    issues or fairly          
+                                                    serious performance       
+                                                    degradation.              
+UNSAFE_VAR_ASSIGNMENT                 Unsafe call   Due to both security     s
+                                      to            and performance          j
+                                      r.insertAd…   concerns, this may not    
+                                      jacentHTML    be set using dynamic      
+                                      for           values which have not     
+                                      argument 1    been adequately           
+                                                    sanitized. This can       
+                                                    lead to security          
+                                                    issues or fairly          
+                                                    serious performance       
+                                                    degradation.              
+UNSAFE_VAR_ASSIGNMENT                 Unsafe        Due to both security     s
+                                      assignment    and performance          j
+                                      to            concerns, this may not    
+                                      innerHTML     be set using dynamic      
+                                                    values which have not     
+                                                    been adequately           
+                                                    sanitized. This can       
+                                                    lead to security          
+                                                    issues or fairly          
+                                                    serious performance       
+                                                    degradation.              

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Compose Draft — web pages to a structured report"
+  },
+  "extDesc": {
+    "message": "Clip article text from several pages, fill Chinese report templates locally, and export a document with numbered sources. No account, no uploads."
+  },
+  "actionTitle": {
+    "message": "Open Compose Draft"
+  },
+  "cmdOpen": {
+    "message": "Open the Compose Draft side panel"
+  }
+}
